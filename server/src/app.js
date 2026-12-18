@@ -92,7 +92,7 @@ app.get("/api/auth/me", (req, res) =>
   res.json({ ...req.user, today: today(), slots }),
 );
 // Routes
-require("./reports")(app,fail)
+require("./reports")(app, fail);
 require("./readings").routes(app, fail);
 app.use(() => fail("Not found.", 404));
 app.use((err, req, res, next) => {
