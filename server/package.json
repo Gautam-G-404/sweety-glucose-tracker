@@ -20,5 +20,9 @@
     "test": "jest --runInBand",
     "migrate": "node src/setup.js",
     "seed": "node src/setup.js seed"
+  },
+  "overrides": {
+    "glob": "15.0.8",
+    "minimatch": "11.0.18"
   }
 }
